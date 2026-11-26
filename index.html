@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ritu's Little World 🎀</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="cursorHeart"></div>
+<div class="floating-hearts"></div>
+
+<!-- OPENING SCREEN -->
+
+<section id="lockScreen" class="screen active">
+
+    <div class="opening-card">
+
+        <div class="opening-teddy">
+            <div class="bear">
+                <div class="ear left"></div>
+                <div class="ear right"></div>
+                <div class="face">
+                    <div class="eyes"></div>
+                    <div class="nose"></div>
+                    <div class="mouth"></div>
+                </div>
+                <div class="body"></div>
+                <div class="heart">💗</div>
+            </div>
+        </div>
+
+        <div class="bow">🎀</div>
+
+        <h1>A Little Surprise</h1>
+
+        <p>Someone made a tiny world just for you.</p>
+
+        <p class="small-text">
+            Can you guess the secret password?
+        </p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Enter your password..."
+        >
+
+        <button onclick="unlockWebsite()">
+            Enter My Little World ♡
+        </button>
+
+        <p id="errorMessage"></p>
+
+        <div class="made-by">
+            Created with ♡ by Avi
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MAIN WEBSITE -->
+
+<section id="mainScreen" class="screen">
+
+    <!-- NAVIGATION -->
+
+    <nav class="navigation">
+
+        <div class="nav-logo">Ritu's World 🎀</div>
+
+        <div class="nav-links">
+
+            <a href="#home">Home</a>
+            <a href="#letterSection">Letter</a>
+            <a href="#wonderland">Wonderland</a>
+            <a href="#surprises">Surprises</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-decoration">🌷 ✨ 🦋</div>
+
+        <p class="welcome">
+            A LITTLE WORLD CREATED JUST FOR YOU
+        </p>
+
+        <h1>Hello, Ritu! 💗</h1>
+
+        <p class="hero-subtitle">
+            Welcome to your very own little wonderland.
+        </p>
+
+        <div class="bedroom">
+
+            <div class="window">
+
+                <div class="window-view">
+                    🌙
+                    <span>✦</span>
+                    <span>☁</span>
+                </div>
+
+                <div class="curtain left-curtain"></div>
+                <div class="curtain right-curtain"></div>
+
+            </div>
+
+            <div class="wall-heart">♡</div>
+
+            <div class="wall-frame">
+                🌸
+                <small>Be Happy</small>
+            </div>
+
+            <div class="bed">
+
+                <div class="pillow"></div>
+
+                <div class="bed-sheet"></div>
+
+            </div>
+
+            <div class="bed-teddy">🧸</div>
+
+            <div class="bedroom-flowers">
+                🌷 🌼 🌸
+            </div>
+
+            <div class="floor"></div>
+
+        </div>
+
+        <p class="hero-note">
+            A little happiness, a little magic, and lots of pink.
+        </p>
+
+        <a href="#letterSection" class="scroll-button">
+            Explore My World ↓
+        </a>
+
+    </section>
+
+
+    <!-- LOVE LETTER -->
+
+    <section id="letterSection" class="section">
+
+        <div class="section-heading">
+
+            <p>A LITTLE SOMETHING FOR YOU</p>
+
+            <h2>A Secret Letter 💌</h2>
+
+        </div>
+
+        <div class="envelope-container" onclick="openEnvelope()">
+
+            <div class="envelope">
+
+                <div class="envelope-flap"></div>
+
+                <div class="envelope-paper">
+                    💗
+                </div>
+
+                <div class="envelope-heart">♡</div>
+
+            </div>
+
+        </div>
+
+        <p class="envelope-hint">
+            Tap the envelope to open your letter.
+        </p>
+
+        <div id="letterContent" class="letter-content">
+
+            <h2>Dear Ritu, 🌷</h2>
+
+            <p>
+                I wanted to create something a little different
+                for you.
+            </p>
+
+            <p>
+                This isn't just a website. It's a tiny collection
+                of smiles, surprises and little moments.
+            </p>
+
+            <p>
+                I hope every time you visit this place,
+                it gives you a reason to smile.
+            </p>
+
+            <h3>With love, Avi ♡</h3>
+
+        </div>
+
+    </section>
+
+
+    <!-- YES / NO -->
+
+    <section class="section">
+
+        <div class="feature-card question-card">
+
+            <div class="card-icon">🥺</div>
+
+            <h2>One Important Question</h2>
+
+            <p>Did you like this little world?</p>
+
+            <div class="button-group">
+
+                <button onclick="yesAnswer()">YES 💗</button>
+
+                <button id="noButton" class="no-button">
+                    NO 🙈
+                </button>
+
+            </div>
+
+            <p id="answerMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- COMPLIMENTS -->
+
+    <section class="section">
+
+        <div class="feature-card">
+
+            <div class="card-icon">🌷</div>
+
+            <h2>Random Sweetness</h2>
+
+            <p>Click below for a little compliment.</p>
+
+            <button onclick="randomCompliment()">
+                Make Me Smile ♡
+            </button>
+
+            <p id="compliment"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TEDDY WONDERLAND -->
+
+    <section id="wonderland" class="section wonderland">
+
+        <div class="section-heading">
+
+            <p>✦ A MAGICAL LITTLE PLACE ✦</p>
+
+            <h2>Teddy Wonderland 🧸</h2>
+
+            <p>Three little friends are waiting for you.</p>
+
+        </div>
+
+        <div class="teddy-house">
+
+            <div class="house-roof"></div>
+
+            <div class="house-window">
+                🌙
+            </div>
+
+            <div class="teddy-garden">
+
+                <div class="teddy-character" onclick="teddyMessage(0)">
+                    🧸
+                    <span>Click me!</span>
+                </div>
+
+                <div class="teddy-character" onclick="teddyMessage(1)">
+                    🐻
+                    <span>Hug me!</span>
+                </div>
+
+                <div class="teddy-character" onclick="teddyMessage(2)">
+                    🧸
+                    <span>Love me!</span>
+                </div>
+
+            </div>
+
+            <div class="garden-floor">
+                🌷 🌸 🌼 🌷 🌸 🌼
+            </div>
+
+        </div>
+
+        <p id="teddyMessage" class="teddy-message">
+            Welcome to our little teddy house! 💗
+        </p>
+
+    </section>
+
+
+    <!-- SURPRISES -->
+
+    <section id="surprises" class="section">
+
+        <div class="section-heading">
+
+            <p>MORE LITTLE HAPPINESS</p>
+
+            <h2>Surprise Corner 🎁</h2>
+
+        </div>
+
+        <div class="surprise-grid">
+
+            <div class="surprise-card">
+
+                <div class="surprise-icon" onclick="openGift(0)">
+                    🎁
+                </div>
+
+                <h3>Little Gift</h3>
+
+                <p>Something special inside.</p>
+
+                <button onclick="openGift(0)">
+                    Open Gift
+                </button>
+
+            </div>
+
+            <div class="surprise-card">
+
+                <div class="surprise-icon" onclick="openGift(1)">
+                    💝
+                </div>
+
+                <h3>Secret Box</h3>
+
+                <p>A tiny secret awaits.</p>
+
+                <button onclick="openGift(1)">
+                    Open Box
+                </button>
+
+            </div>
+
+            <div class="surprise-card">
+
+                <div class="surprise-icon" onclick="openGift(2)">
+                    🌷
+                </div>
+
+                <h3>Flower Box</h3>
+
+                <p>A little happiness.</p>
+
+                <button onclick="openGift(2)">
+                    Open Flower
+                </button>
+
+            </div>
+
+        </div>
+
+        <p id="giftMessage" class="gift-message"></p>
+
+    </section>
+
+
+    <!-- FINAL SURPRISE -->
+
+    <section class="final-section">
+
+        <div class="final-teddy">🧸💗</div>
+
+        <h2>One Last Surprise...</h2>
+
+        <p>
+            Every little detail of this place was created
+            to bring a smile to your face.
+        </p>
+
+        <button onclick="finalSurprise()">
+            Open Your Final Surprise 💗
+        </button>
+
+    </section>
+
+
+    <footer>
+
+        <p>Made especially for Ritu 🎀</p>
+
+        <h3>Created with ♡ by Avi</h3>
+
+        <p class="footer-small">
+            A little world. A little happiness. Endless smiles.
+        </p>
+
+    </footer>
+
+</section>
+
+
+<!-- FINAL POPUP -->
+
+<div id="surpriseOverlay" class="surprise-overlay">
+
+    <div class="surprise-content">
+
+        <div class="surprise-teddy">🧸💗</div>
+
+        <h1>Dear Ritu!</h1>
+
+        <p>
+            If I could give you one thing in this world,
+            it would be the ability to see yourself
+            through my eyes.
+        </p>
+
+        <p>
+            You would realise how special you are. 🌷
+        </p>
+
+        <h2>With love, Avi ♡</h2>
+
+        <button onclick="closeSurprise()">
+            Back to My World 🎀
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
